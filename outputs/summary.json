@@ -1,0 +1,72 @@
+{
+  "data_note": "Fully synthetic transactions generated in December 2026. No real superstore data.",
+  "transactions": 9900,
+  "date_range": [
+    "2023-01-01",
+    "2025-12-30"
+  ],
+  "headline_totals": {
+    "transactions": 9900,
+    "total_sales": 2777375.78,
+    "total_profit": 559612.14,
+    "profit_margin_pct": 20.15,
+    "average_order_value": 280.54
+  },
+  "sales_by_category": [
+    {
+      "category": "Furniture",
+      "transactions": 1451,
+      "total_sales": 1384260.01,
+      "total_profit": 235777.17,
+      "profit_margin_pct": 17.03
+    },
+    {
+      "category": "Technology",
+      "transactions": 2996,
+      "total_sales": 906320.04,
+      "total_profit": 203851.04,
+      "profit_margin_pct": 22.49
+    },
+    {
+      "category": "Office Supplies",
+      "transactions": 5453,
+      "total_sales": 486795.73,
+      "total_profit": 119983.93,
+      "profit_margin_pct": 24.65
+    }
+  ],
+  "sales_by_region": [
+    {
+      "region": "South",
+      "transactions": 2463,
+      "total_sales": 721193.8,
+      "total_profit": 146207.95
+    },
+    {
+      "region": "East",
+      "transactions": 2448,
+      "total_sales": 687889.14,
+      "total_profit": 138867.36
+    },
+    {
+      "region": "West",
+      "transactions": 2504,
+      "total_sales": 685802.67,
+      "total_profit": 138079.63
+    },
+    {
+      "region": "Central",
+      "transactions": 2485,
+      "total_sales": 682490.17,
+      "total_profit": 136457.2
+    }
+  ],
+  "top_product_by_profit": {
+    "product_name": "Conference Table",
+    "category": "Furniture",
+    "units_sold": 1113,
+    "total_sales": 668179.69,
+    "total_profit": 128601.96
+  },
+  "power_bi_note": "No .pbix file is included. See docs/dax_measures.md to recreate the dashboard."
+}
